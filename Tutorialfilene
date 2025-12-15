@@ -1,0 +1,93 @@
+import random
+
+hangman = [
+        """
+        +---+
+        |   |
+            |
+            |
+            |
+            |
+        =========
+        """,
+        """
+        +---+
+        |   |
+        O   |
+            |
+            |
+            |
+        =========
+        """,
+        """
+        +---+
+        |   |
+        O   |
+        |   |
+            |
+            |
+        =========
+        """,
+        """
+        +---+
+        |   |
+        O   |
+        /|   |
+            |
+            |
+        =========
+        """,
+        """
+        +---+
+        |   |
+        O   |
+        /|\\  |
+            |
+            |
+        =========
+        """,
+        """
+        +---+
+        |   |
+        O   |
+        /|\\  |
+        /    |
+            |
+        =========
+        """,
+        """
+        +---+
+        |   |
+        O   |
+        /|\\  |
+        / \\  |
+            |
+        =========
+        """
+    ]
+
+ordliste = [
+    "banane", "fuglse", "himmel", "skogen", "skuter", "planet", "drikke", "katter",
+    "hester", "mapper", "skriva", "databo", "server", "python", "kodeks", "spille",
+    "varmer", "kulden", "sengen", "sofaen", "gardin", "lamper", "bordet", "stoler",
+    "gulvet", "brette", "skrubb", "plante", "blomster", "taller", "tastat", "musikk",
+    "lydrom", "bølger", "havene", "strand", "fjella", "elvene", "skater", "skøyte",
+    "tanken", "hjerta", "hodene", "hjulene", "motorer", "kabler", "skruer", "hammer",
+    "batter", "ladere", "laptop", "skjerm", "kamera", "bilder", "format", "system",
+    "knuter", "farger", "kasser", "papper", "boksen", "veggen", "takene", "gulvte",
+    "hunder", "fisker", "lærer", "skoler", "busser", "biler", "trener", "maleri",
+    "kunstn", "koderi", "appene", "mobils", "kleser", "jakker", "bukser", "gensre",
+    "skoene", "støvle", "tepper", "puter", "dynene", "skrive", "tavlen", "kraner",
+    "flyene", "skipene", "ankere", "bygger", "museer", "kultur", "bakeri", "kafene",
+    "burger", "pizzaa", "grillr", "stekte", "kokken", "smaker", "krydde", "groove",
+    "poeten", "tekste", "filmer", "serier", "skuesp", "sprite", "figure", "brevet",
+    "arkene", "tanken", "verden", "jorden", "månen", "stjæle", "lysene", "lampen",
+    "sporet", "skogen", "rasene", "broene", "gately", "skygge", "tingen", "rotete",
+    "smarte", "tuller", "snakke", "printe", "bygden", "byenre", "landet", "kysten",
+    "torden", "regner", "vindst", "storme", "isslag", "snøene", "varmen", "frostn",
+    "brusen", "saften", "vannet", "glasse", "koppene", "kaffen", "tepose", "isbitn",
+    "frukta", "pæreer", "epleet", "appels", "druene", "salter", "pepper", "smøret",
+    "oliven", "nudler", "pastaa", "banene", "stativ", "tekstl", "pennen", "skisse",
+    "lagetn", "gruppa", "venner", "sister", "broren", "mammen", "pappen", "tantaa",
+    "onkele", "jenter", "gutter", "kroner", "penger"
+    ]
